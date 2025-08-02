@@ -1,0 +1,122 @@
+/* Border animation keyframes */
+@keyframes borderPulse {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.border-anim {
+  padding: 4px; /* Thickness of the animated border */
+  border-radius: 12px;
+  background: linear-gradient(270deg, #ff00cc, #3333ff, #00ffcc, #ffcc00, #ff00cc);
+  background-size: 600% 600%;
+  animation: borderPulse 6s ease infinite;
+  width: fit-content;
+  margin: auto;
+  margin-top: rem;
+
+
+}
+
+.question-card {
+  background-color: #22f7e2;
+  padding: 25px;
+  width: 600px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.question-card h2 {
+  color: #222;
+}
+
+.question-card ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.question-card li {
+  margin: 10px 0;
+}
+
+.question-card button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.question-card button:hover {
+  background-color: #0056b3;
+}
+
+.App h1 {
+  color: rgb(213, 198, 198);
+  text-align: center;
+}
+.result-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5rem;
+}
+
+.result-card {
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  max-width: 500px;
+  width: 90%;
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+.result-card h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.result-card .score {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.result-card .message {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.retry-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.retry-btn:hover {
+  background-color: #0056b3;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
